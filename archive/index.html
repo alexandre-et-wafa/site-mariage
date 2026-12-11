@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wafa & Alexandre - Notre Mariage</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Montserrat:wght@300;400;500&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- navigation verticale v1 ==> canceled 
+    <nav class="section-nav" aria-label="Navigation">
+        <a href="#accueil" class="nav-dot active" aria-label="Accueil">
+            <span></span>
+        </a>
+        <a href="#histoire" class="nav-dot" aria-label="Notre histoire">
+            <span></span>
+        </a>
+        <a href="#cadeau" class="nav-dot" aria-label="Nous faire un cadeau">
+            <span></span>
+        </a>
+        <a href="#rsvp" class="nav-dot" aria-label="RSVP">
+            <span></span>
+        </a>
+    </nav>-->
+
+    <!-- header avec l'image de background et le titre -->
+    <section id="accueil" class="page-section hero" style="background-image: url('images/scene.jpg');">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>Wafa & Alexandre</h1>
+            <p>se marient !</p>
+            <p>15.05.2027</p>
+        </div>
+        <nav class="hero-navigation" aria-label="Navigation principale">
+            <a href="#histoire"> Infos </a>
+            <a href="#rsvp"> RSVP </a>
+            <a href="#cadeau"> Cadeau </a>
+        </nav>
+    </section>
+
+    <!-- section d'intro du site -->
+    <section id="histoire" class="page-section light-section">
+        <a href="#accueil" class="section-navigation section-navigation-top">
+            <span class="navigation-arrow">↑</span>
+        </a>
+        <div class="section-content">
+            <p class="eyebrow">Notre histoire</p>
+            <h2>Un jour à partager avec vous</h2>
+            <div class="text-content">
+                <p>
+                    Après toutes ces années, nous avons décidé de nous dire oui et nous serions
+                    très heureux de vous avoir à nos côtés pour célébrer cette journée particulière.
+                </p>
+                <p>
+                    Retrouvez ici toutes les informations concernant notre mariage,
+                    et bien sûr la possibilité de confirmer votre présence.
+                </p>
+            </div>
+        </div>
+        <a href="#cadeau" class="section-navigation section-navigation-bottom">
+            <span class="navigation-arrow">↓</span>
+        </a>
+        <footer>
+            <span>Wafa & Alexandre</span>
+        </footer>
+    </section>
+
+    <!-- section lien cagnotte -->
+    <section id="cadeau" class="page-section gift-section">
+        <a href="#histoire" class="section-navigation section-navigation-top">
+            <span class="navigation-arrow">↑</span>
+        </a>
+        <div class="section-content">
+            <h2>Nous faire un cadeau</h2>
+            <div class="text-content">
+                <p> Votre présence à nos côtés est déjà le plus beau des cadeaux! </p>
+                <p> Si toutefois vous souhaitez participer à notre voyage de noces et à nos futurs projets, nous avons
+                    créé une cagnotte à cette occasion. </p>
+            </div>
+            <a href=null class="main-button" target="_blank" rel="noopener noreferrer">
+                Accéder à la cagnotte
+            </a>
+        </div>
+        <a href="#rsvp" class="section-navigation section-navigation-bottom">
+            <span class="navigation-arrow">↓</span>
+        </a>
+        <footer>
+            <span>Wafa & Alexandre</span>
+        </footer>
+    </section>
+
+    <!-- section formulaire  -->
+    <section id="rsvp" class="page-section rsvp-section">
+        <a href="#cadeau" class="section-navigation section-navigation-top">
+            <span class="navigation-arrow">↑</span>
+        </a>
+        <div id="rsvp-base" class="section-content rsvp-content active">
+            <p class="eyebrow">RSVP</p>
+            <h2>Votre présence</h2>
+            <p class="rsvp-intro">Merci de nous confirmer votre présence avant le <strong>XX XX 2027</strong>.</p>
+
+            <form id="rsvp-form" class="rsvp-form">
+                <div id="rsvp-step-1" class="rsvp-step active">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="name"> Votre ou vos nom(s) </label>
+                            <input type="text" id="name" name="name" placeholder="Votre nom" required>
+                        </div>
+                        <div class="form-group">
+                            <label> Serez-vous présent(e) ? </label>
+                            <div class="radio-group">
+                                <label class="radio-option">
+                                    <input type="radio" name="presence" value="Oui">
+                                    <span>Oui</span>
+                                </label>
+                                <label class="radio-option">
+                                    <input type="radio" name="presence" value="Non">
+                                    <span>Non</span>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+                    <button type="button" id="next-button" class="main-button"> Suivant </button>
+                </div>
+                <div id="rsvp-step-2" class="rsvp-step">
+                    <div class="form-group">
+                        <label for="email"> Adresse e-mail </label>
+                        <input type="email" id="email" name="email" placeholder="vous@example.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Une information supplémentaire (régime alimentaire), ou un petit mot?
+                        </label>
+                        <textarea id="message" name="message" rows="3" placeholder="Votre message..."></textarea>
+                    </div>
+                    <div class="rsvp-buttons">
+                        <button type="button" id="previous-button" class="secondary-button"> Précédent </button>
+                        <button type="button" id="confirm-button" class="main-button"> Confirmer </button>
+                    </div>
+                </div>
+            </form>
+        </div>
+        <div id="rsvp-success" class="section-content rsvp-success">
+            <p class="eyebrow">Merci</p>
+            <h2>Votre réponse est enregistrée</h2>
+            <p>Nous avons bien reçu votre réponse.</p>
+        </div>
+
+        <footer>
+            <span>Wafa & Alexandre</span>
+        </footer>
+    </section>
+
+    <script src="./rsvp.js"></script>
+</body>
+
+</html>
