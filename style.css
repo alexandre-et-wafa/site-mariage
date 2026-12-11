@@ -136,26 +136,41 @@ h3 {
     margin-top: 15px;
 }
 
+
 /* Coordonnées en bas */
 
 .contact {
-    font-size: 0.7rem;
-    letter-spacing: 1px;
-    line-height: 2;
+    position: absolute;
 
-    text-align: center;
+    bottom: 25px;
+    left: 5%;
+    right: 5%;
+
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.7rem;
+    font-weight: 300;
+
+    letter-spacing: 1px;
+    line-height: 1.8;
+
+    text-align: left;
+}
+
+.contact-left {
+    text-align: left;
+}
+
+.contact-right {
+    text-align: right;
 }
 
 .accueil-contact {
-    position: absolute;
-
     z-index: 2;
-
-    bottom: 25px;
-    left: 0;
-    right: 0;
-
-    color: var(--white);
+    color: white;
 }
 
 
@@ -425,7 +440,7 @@ h3 {
 }
 
 .rsvp-contact {
-    margin-top: 25px;
+    color: var(--text);
 }
 
 
@@ -664,6 +679,19 @@ h3 {
 
     .reception-item p {
         font-size: 0.68rem;
+    }
+
+}
+
+@media screen and (max-width: 768px) {
+
+    .contact {
+        left: 5%;
+        right: 5%;
+        bottom: 18px;
+
+        font-size: 0.55rem;
+        letter-spacing: 0.5px;
     }
 
 }
