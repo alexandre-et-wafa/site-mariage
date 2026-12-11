@@ -95,7 +95,7 @@ h3 {
     text-align: center;
 }
 
-/* Filtre noir et blanc + voile */
+/* Image en noir et blanc */
 
 .accueil::before {
     content: "";
@@ -108,6 +108,8 @@ h3 {
     z-index: 0;
 }
 
+/* Voile sombre */
+
 .accueil-overlay {
     position: absolute;
     inset: 0;
@@ -116,6 +118,8 @@ h3 {
 
     z-index: 1;
 }
+
+/* Titre principal */
 
 .accueil h1 {
     position: relative;
@@ -137,7 +141,9 @@ h3 {
 }
 
 
-/* Coordonnées en bas */
+/* ========================================= */
+/* COORDONNEES EN BAS DES SECTIONS */
+/* ========================================= */
 
 .contact {
     position: absolute;
@@ -156,21 +162,31 @@ h3 {
 
     letter-spacing: 1px;
     line-height: 1.8;
-
-    text-align: left;
 }
+
+/* Bloc gauche : RSVP et adresse mail */
 
 .contact-left {
     text-align: left;
 }
 
+/* Bloc droit : numéros de téléphone */
+
 .contact-right {
     text-align: right;
 }
 
+/* Coordonnées section accueil */
+
 .accueil-contact {
     z-index: 2;
-    color: white;
+    color: var(--white);
+}
+
+/* Coordonnées section RSVP */
+
+.rsvp-contact {
+    color: var(--text);
 }
 
 
@@ -205,6 +221,8 @@ h3 {
     margin: 0 auto;
 }
 
+/* Image */
+
 .intro-image {
     width: 45%;
     height: 55vh;
@@ -216,6 +234,8 @@ h3 {
 
     object-fit: cover;
 }
+
+/* Texte */
 
 .intro-text {
     width: 40%;
@@ -267,6 +287,8 @@ h3 {
 .reception-column {
     width: 100%;
 }
+
+/* Titres */
 
 .programme-section h2 {
     text-align: left;
@@ -345,6 +367,8 @@ h3 {
     object-position: center;
 }
 
+/* Crédit photographique */
+
 .credit {
     text-align: center;
 
@@ -383,6 +407,8 @@ h3 {
     gap: 8%;
 }
 
+/* Image */
+
 .cadeaux-image {
     width: 45%;
     height: 48vh;
@@ -394,6 +420,8 @@ h3 {
 
     object-fit: cover;
 }
+
+/* Texte */
 
 .cadeaux-text {
     width: 35%;
@@ -427,6 +455,8 @@ h3 {
     margin-bottom: 35px;
 }
 
+/* Photographie centrale */
+
 .rsvp-image {
     width: min(60%, 550px);
     height: 48vh;
@@ -440,7 +470,7 @@ h3 {
 }
 
 .rsvp-contact {
-    color: var(--text);
+    margin-top: 25px;
 }
 
 
@@ -501,7 +531,31 @@ h3 {
     }
 
     .accueil-contact {
-        bottom: 20px;
+        bottom: 18px;
+    }
+
+
+    /* COORDONNEES */
+
+    .contact {
+        left: 5%;
+        right: 5%;
+        bottom: 18px;
+
+        font-size: clamp(0.48rem, 1.7vw, 0.58rem);
+        letter-spacing: 0.3px;
+        line-height: 1.8;
+
+        gap: 10px;
+    }
+
+    .contact-left {
+        max-width: 48%;
+    }
+
+    .contact-right {
+        max-width: 52%;
+        overflow-wrap: anywhere;
     }
 
 
@@ -650,11 +704,6 @@ h3 {
         margin-top: 20px;
     }
 
-    .contact {
-        font-size: 0.58rem;
-        line-height: 1.8;
-    }
-
 }
 
 
@@ -681,17 +730,8 @@ h3 {
         font-size: 0.68rem;
     }
 
-}
-
-@media screen and (max-width: 768px) {
-
     .contact {
-        left: 5%;
-        right: 5%;
-        bottom: 18px;
-
-        font-size: 0.55rem;
-        letter-spacing: 0.5px;
+        font-size: 0.46rem;
     }
 
 }
