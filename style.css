@@ -78,39 +78,33 @@ h3 {
 
 
 /* ========================================= */
-/* SECTION 1 : ACCUEIL */
+/* BACKGROUNDS DES SECTIONS 1 ET 7 */
 /* ========================================= */
 
-.accueil {
-    display: flex;
-    align-items: center;
-    justify-content: center;
+.accueil::before,
+.rsvp-section::before {
 
-    background-image: url("images/accueil.jpg");
+    content: "";
+
+    position: absolute;
+    inset: 0;
+
+    background-image: url("images/background.jpg");
     background-position: center;
     background-size: cover;
     background-repeat: no-repeat;
 
-    color: var(--white);
-    text-align: center;
-}
-
-/* Image en noir et blanc */
-
-.accueil::before {
-    content: "";
-    position: absolute;
-    inset: 0;
-
-    background: inherit;
     filter: grayscale(100%);
 
     z-index: 0;
 }
 
-/* Voile sombre */
 
-.accueil-overlay {
+/* Voile sombre sur les backgrounds */
+
+.accueil-overlay,
+.rsvp-overlay {
+
     position: absolute;
     inset: 0;
 
@@ -119,9 +113,25 @@ h3 {
     z-index: 1;
 }
 
+
+/* ========================================= */
+/* SECTION 1 : ACCUEIL */
+/* ========================================= */
+
+.accueil {
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: var(--white);
+    text-align: center;
+}
+
 /* Titre principal */
 
 .accueil h1 {
+
     position: relative;
     z-index: 2;
 
@@ -132,6 +142,7 @@ h3 {
 }
 
 .accueil h1 span {
+
     display: block;
 
     font-size: 0.65em;
@@ -146,6 +157,7 @@ h3 {
 /* ========================================= */
 
 .contact {
+
     position: absolute;
 
     bottom: 25px;
@@ -153,10 +165,12 @@ h3 {
     right: 5%;
 
     display: flex;
+
     align-items: flex-end;
     justify-content: space-between;
 
     font-family: 'Montserrat', sans-serif;
+
     font-size: 0.7rem;
     font-weight: 300;
 
@@ -179,6 +193,7 @@ h3 {
 /* Coordonnées section accueil */
 
 .accueil-contact {
+
     z-index: 2;
     color: var(--white);
 }
@@ -186,7 +201,9 @@ h3 {
 /* Coordonnées section RSVP */
 
 .rsvp-contact {
-    color: var(--text);
+
+    z-index: 2;
+    color: var(--white);
 }
 
 
@@ -195,6 +212,7 @@ h3 {
 /* ========================================= */
 
 .introduction {
+
     background: var(--cream);
 
     display: flex;
@@ -208,6 +226,7 @@ h3 {
 }
 
 .intro-content {
+
     display: flex;
 
     align-items: center;
@@ -224,11 +243,13 @@ h3 {
 /* Image */
 
 .intro-image {
+
     width: 45%;
     height: 55vh;
 }
 
 .intro-image img {
+
     width: 100%;
     height: 100%;
 
@@ -238,6 +259,7 @@ h3 {
 /* Texte */
 
 .intro-text {
+
     width: 40%;
 
     font-size: 0.9rem;
@@ -254,12 +276,14 @@ h3 {
 /* ========================================= */
 
 .photo-section {
+
     padding: 0;
 
     background: var(--beige);
 }
 
 .photo-section img {
+
     width: 100%;
     height: 100%;
 
@@ -273,6 +297,7 @@ h3 {
 /* ========================================= */
 
 .programme-section {
+
     background: var(--cream);
 
     display: grid;
@@ -291,6 +316,7 @@ h3 {
 /* Titres */
 
 .programme-section h2 {
+
     text-align: left;
     margin-bottom: 30px;
 }
@@ -298,6 +324,7 @@ h3 {
 /* Programme */
 
 .programme-item {
+
     display: flex;
 
     align-items: center;
@@ -312,6 +339,7 @@ h3 {
 }
 
 .programme-item span {
+
     min-width: 55px;
 
     font-weight: 400;
@@ -325,11 +353,13 @@ h3 {
 }
 
 .reception-item h3 {
+
     font-size: 1.5rem;
     margin-bottom: 5px;
 }
 
 .reception-item p {
+
     font-size: 0.82rem;
     line-height: 1.7;
 }
@@ -340,6 +370,7 @@ h3 {
 /* ========================================= */
 
 .galerie-section {
+
     background: var(--beige);
 
     display: flex;
@@ -349,6 +380,7 @@ h3 {
 }
 
 .galerie {
+
     display: flex;
 
     flex: 1;
@@ -360,6 +392,7 @@ h3 {
 }
 
 .galerie img {
+
     width: 30%;
     height: 55vh;
 
@@ -370,6 +403,7 @@ h3 {
 /* Crédit photographique */
 
 .credit {
+
     text-align: center;
 
     font-size: 0.65rem;
@@ -384,6 +418,7 @@ h3 {
 /* ========================================= */
 
 .cadeaux-section {
+
     background: var(--cream);
 
     display: flex;
@@ -393,12 +428,14 @@ h3 {
 }
 
 .cadeaux-section h2 {
+
     max-width: 850px;
 
     margin: 0 auto 45px;
 }
 
 .cadeaux-content {
+
     display: flex;
 
     align-items: center;
@@ -410,11 +447,13 @@ h3 {
 /* Image */
 
 .cadeaux-image {
+
     width: 45%;
     height: 48vh;
 }
 
 .cadeaux-image img {
+
     width: 100%;
     height: 100%;
 
@@ -424,6 +463,7 @@ h3 {
 /* Texte */
 
 .cadeaux-text {
+
     width: 35%;
 
     font-size: 0.9rem;
@@ -440,7 +480,6 @@ h3 {
 /* ========================================= */
 
 .rsvp-section {
-    background: var(--beige);
 
     display: flex;
     flex-direction: column;
@@ -449,28 +488,38 @@ h3 {
     justify-content: center;
 
     text-align: center;
+
+    color: var(--white);
 }
 
+/* Titre */
+
 .rsvp-section h2 {
+
+    position: relative;
+    z-index: 2;
+
     margin-bottom: 35px;
+    color: var(--white);
 }
 
 /* Photographie centrale */
 
 .rsvp-image {
+
+    position: relative;
+    z-index: 2;
+
     width: min(60%, 550px);
     height: 48vh;
 }
 
 .rsvp-image img {
+
     width: 100%;
     height: 100%;
 
     object-fit: cover;
-}
-
-.rsvp-contact {
-    margin-top: 25px;
 }
 
 
@@ -481,6 +530,7 @@ h3 {
 @media screen and (max-width: 1024px) {
 
     .section {
+
         padding-left: 6%;
         padding-right: 6%;
     }
@@ -507,6 +557,7 @@ h3 {
 @media screen and (max-width: 768px) {
 
     :root {
+
         --section-height: 92svh;
         --section-gap: 2svh;
     }
@@ -530,14 +581,11 @@ h3 {
         font-size: clamp(2.8rem, 11vw, 4rem);
     }
 
-    .accueil-contact {
-        bottom: 18px;
-    }
-
 
     /* COORDONNEES */
 
     .contact {
+
         left: 5%;
         right: 5%;
         bottom: 18px;
@@ -554,7 +602,9 @@ h3 {
     }
 
     .contact-right {
+
         max-width: 52%;
+
         overflow-wrap: anywhere;
     }
 
@@ -570,16 +620,19 @@ h3 {
     }
 
     .intro-content {
+
         flex-direction: column;
         gap: 20px;
     }
 
     .intro-image {
+
         width: 100%;
         height: 34vh;
     }
 
     .intro-text {
+
         width: 100%;
 
         font-size: 0.76rem;
@@ -601,6 +654,7 @@ h3 {
     /* PROGRAMME ET RECEPTION */
 
     .programme-section {
+
         display: block;
 
         padding-top: 35px;
@@ -618,7 +672,9 @@ h3 {
     }
 
     .programme-item {
+
         padding: 10px 0;
+
         font-size: 0.72rem;
     }
 
@@ -631,6 +687,7 @@ h3 {
     }
 
     .reception-item p {
+
         font-size: 0.72rem;
         line-height: 1.6;
     }
@@ -643,6 +700,7 @@ h3 {
     }
 
     .galerie {
+
         flex-direction: column;
 
         justify-content: center;
@@ -651,11 +709,13 @@ h3 {
     }
 
     .galerie img {
+
         width: 100%;
         height: 24vh;
     }
 
     .credit {
+
         margin-top: 12px;
         font-size: 0.6rem;
     }
@@ -668,16 +728,19 @@ h3 {
     }
 
     .cadeaux-content {
+
         flex-direction: column;
         gap: 20px;
     }
 
     .cadeaux-image {
+
         width: 100%;
         height: 32vh;
     }
 
     .cadeaux-text {
+
         width: 100%;
 
         font-size: 0.78rem;
@@ -696,6 +759,7 @@ h3 {
     }
 
     .rsvp-image {
+
         width: 100%;
         height: 38vh;
     }
