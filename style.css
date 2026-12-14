@@ -39,7 +39,7 @@ h1, h2, h3 {
   padding: 60px 8%;
 }
 
-/* Fonds des sections 1 et 7 : photo en couleur */
+/* Fonds des sections 1 et 7 en couleur */
 .accueil::before,
 .rsvp-section::before {
   content: "";
@@ -402,11 +402,7 @@ h1, h2, h3 {
     line-height: 1.6;
   }
 
-  .photo-section img {
-    object-fit: cover;
-  }
-
-  /* Section 4 : tout visible sans défilement */
+  /* Section 4 : affichage sans défilement */
   .programme-section {
     display: flex;
     flex-direction: column;
@@ -454,27 +450,29 @@ h1, h2, h3 {
     line-height: 1.35;
   }
 
-  /* Galerie : photos nettement plus grandes sur téléphone */
+  /* Galerie mobile : portraits empilés, largeur 75 % */
   .galerie-section {
-    padding: 20px 3% 35px;
+    padding: 18px 0 38px;
   }
 
   .galerie {
     width: 100%;
     height: 100%;
+    display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    gap: 12px;
+    gap: 8px;
   }
 
   .galerie img {
-    width: 100%;
+    display: block;
+    width: 75%;
     height: auto;
-    max-width: 100%;
-    max-height: 28vh;
+    max-width: 75%;
+    max-height: none;
     object-fit: contain;
-    object-position: center;
+    flex: 0 0 auto;
   }
 
   .photo-credit {
@@ -518,6 +516,7 @@ h1, h2, h3 {
   }
 
   .galerie img {
-    max-height: 27vh;
+    width: 75%;
+    max-width: 75%;
   }
 }
