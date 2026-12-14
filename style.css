@@ -10,7 +10,6 @@
     --section-gap: 2vh;
 }
 
-
 /* RÉGLAGES GÉNÉRAUX */
 
 * {
@@ -30,9 +29,7 @@ body {
     font-weight: 300;
 }
 
-h1,
-h2,
-h3 {
+h1, h2, h3 {
     font-family: 'Cormorant Garamond', serif;
     font-weight: 400;
 }
@@ -47,7 +44,6 @@ p {
     line-height: 1.8;
 }
 
-
 /* STRUCTURE DES SECTIONS */
 
 .section {
@@ -58,7 +54,6 @@ p {
     overflow: hidden;
     padding: 60px 8%;
 }
-
 
 /* FONDS DES SECTIONS 1 ET 7 */
 
@@ -82,7 +77,6 @@ p {
     background: rgba(0, 0, 0, 0.30);
     z-index: 1;
 }
-
 
 /* SECTION 1 : ACCUEIL */
 
@@ -110,7 +104,6 @@ p {
     margin-top: 15px;
 }
 
-
 /* COORDONNÉES */
 
 .contact {
@@ -118,11 +111,9 @@ p {
     bottom: 25px;
     left: 5%;
     right: 5%;
-
     display: flex;
     align-items: flex-end;
     justify-content: space-between;
-
     font-size: 0.7rem;
     letter-spacing: 0.08em;
     line-height: 1.8;
@@ -147,7 +138,6 @@ p {
     color: var(--white);
 }
 
-
 /* SECTION 2 : INTRODUCTION */
 
 .introduction {
@@ -169,18 +159,23 @@ p {
     width: 100%;
 }
 
+/* Image sans hauteur forcée ni recadrage */
+
 .intro-image {
     width: 45%;
-    height: 55vh;
+    max-height: 55vh;
     display: flex;
     justify-content: center;
     align-items: center;
+    overflow: hidden;
 }
 
 .intro-image img {
+    display: block;
     width: 100%;
-    height: 100%;
-    object-fit: cover;
+    height: auto;
+    max-height: 55vh;
+    object-fit: contain;
     object-position: center;
 }
 
@@ -192,7 +187,6 @@ p {
 .intro-text p {
     margin-bottom: 20px;
 }
-
 
 /* SECTION 3 : GRANDE PHOTO */
 
@@ -207,7 +201,6 @@ p {
     object-fit: cover;
     object-position: center;
 }
-
 
 /* SECTION 4 : PROGRAMME ET RÉCEPTION */
 
@@ -262,7 +255,6 @@ p {
     line-height: 1.6;
 }
 
-
 /* SECTION 5 : GALERIE PHOTO */
 
 .galerie-section {
@@ -281,21 +273,12 @@ p {
     gap: 3%;
 }
 
-/*
-Les photos conservent leurs proportions originales.
-On limite leur taille maximale sans leur imposer
-une largeur ou une hauteur fixe.
-*/
-
 .galerie img {
     display: block;
-
     width: auto;
     height: auto;
-
     max-width: 30%;
     max-height: 55vh;
-
     object-fit: contain;
     object-position: center;
 }
@@ -309,7 +292,6 @@ une largeur ou une hauteur fixe.
     font-size: 0.65rem;
     letter-spacing: 0.08em;
 }
-
 
 /* SECTION 6 : CADEAUX */
 
@@ -357,7 +339,6 @@ une largeur ou une hauteur fixe.
     margin-bottom: 20px;
 }
 
-
 /* SECTION 7 : RSVP */
 
 .rsvp-section {
@@ -374,25 +355,27 @@ une largeur ou une hauteur fixe.
     margin-bottom: 35px;
 }
 
+/* Image sans hauteur forcée ni recadrage */
+
 .rsvp-image {
     position: relative;
     z-index: 2;
-
     width: min(60%, 550px);
-    height: 48vh;
-
+    max-height: 48vh;
     display: flex;
     align-items: center;
     justify-content: center;
+    overflow: hidden;
 }
 
 .rsvp-image img {
+    display: block;
     width: 100%;
-    height: 100%;
-    object-fit: cover;
+    height: auto;
+    max-height: 48vh;
+    object-fit: contain;
     object-position: center;
 }
-
 
 /* TABLETTES */
 
@@ -420,7 +403,6 @@ une largeur ou une hauteur fixe.
         max-width: 31%;
     }
 }
-
 
 /* MOBILES */
 
@@ -472,7 +454,14 @@ une largeur ou une hauteur fixe.
 
     .intro-image {
         width: 100%;
-        height: 32vh;
+        max-height: 32vh;
+    }
+
+    .intro-image img {
+        width: 100%;
+        height: auto;
+        max-height: 32vh;
+        object-fit: contain;
     }
 
     .intro-text {
@@ -546,10 +535,8 @@ une largeur ou une hauteur fixe.
     .galerie img {
         width: auto;
         height: auto;
-
         max-width: 85%;
         max-height: 24vh;
-
         object-fit: contain;
     }
 
@@ -593,10 +580,16 @@ une largeur ou une hauteur fixe.
 
     .rsvp-image {
         width: 85%;
-        height: 38vh;
+        max-height: 38vh;
+    }
+
+    .rsvp-image img {
+        width: 100%;
+        height: auto;
+        max-height: 38vh;
+        object-fit: contain;
     }
 }
-
 
 /* PETITS TÉLÉPHONES */
 
@@ -618,5 +611,4 @@ une largeur ou une hauteur fixe.
     .rsvp-section h2 {
         font-size: 1.65rem;
     }
-
 }
