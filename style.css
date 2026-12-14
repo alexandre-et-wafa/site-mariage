@@ -353,7 +353,7 @@ h1, h2, h3 {
   }
 }
 
-/* Téléphones */
+/* Téléphones : les sections grandissent selon leur contenu */
 @media (max-width: 768px) {
   :root {
     --section-height: 92svh;
@@ -361,12 +361,28 @@ h1, h2, h3 {
   }
 
   .section {
-    padding: 30px 6%;
+    height: auto;
+    min-height: var(--section-height);
+    overflow: visible;
+    padding: 35px 6%;
+  }
+
+  /* Accueil */
+  .accueil {
+    min-height: 92svh;
+    height: 92svh;
+    overflow: hidden;
   }
 
   .contact {
     bottom: 15px;
     font-size: 0.58rem;
+  }
+
+  /* Sections 2 et 6 */
+  .introduction,
+  .cadeaux-section {
+    justify-content: center;
   }
 
   .introduction h2,
@@ -378,7 +394,7 @@ h1, h2, h3 {
   .intro-content,
   .cadeaux-content {
     flex-direction: column;
-    gap: 15px;
+    gap: 20px;
   }
 
   .intro-image,
@@ -389,11 +405,12 @@ h1, h2, h3 {
   }
 
   .intro-image {
-    max-height: 32vh;
+    max-height: none;
   }
 
   .intro-image img {
-    max-height: 32vh;
+    width: 100%;
+    max-height: none;
   }
 
   .intro-text,
@@ -402,15 +419,36 @@ h1, h2, h3 {
     line-height: 1.6;
   }
 
-  /* Section 4 : affichage sans défilement */
+  .cadeaux-image {
+    height: auto;
+  }
+
+  .cadeaux-image img {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+  }
+
+  /* Section 3 */
+  .photo-section {
+    height: 92svh;
+    min-height: 92svh;
+    padding: 0;
+    overflow: hidden;
+  }
+
+  /* Section 4 */
   .programme-section {
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: stretch;
-    gap: 16px;
-    overflow: hidden;
-    padding: 22px 7%;
+    gap: 25px;
+    padding: 35px 7%;
+    height: auto;
+    min-height: 92svh;
+    overflow: visible;
   }
 
   .programme-column,
@@ -421,14 +459,14 @@ h1, h2, h3 {
 
   .programme-section h2 {
     font-size: 1.8rem;
-    margin-bottom: 9px;
+    margin-bottom: 12px;
   }
 
   .programme-item {
     gap: 10px;
-    padding: 5px 0;
+    padding: 7px 0;
     font-size: 0.68rem;
-    line-height: 1.35;
+    line-height: 1.4;
   }
 
   .programme-item .time {
@@ -437,32 +475,35 @@ h1, h2, h3 {
   }
 
   .reception-item {
-    margin-bottom: 7px;
+    margin-bottom: 12px;
   }
 
   .reception-item h3 {
-    font-size: 1.15rem;
-    margin-bottom: 2px;
+    font-size: 1.2rem;
+    margin-bottom: 3px;
   }
 
   .reception-item p {
-    font-size: 0.66rem;
-    line-height: 1.35;
+    font-size: 0.68rem;
+    line-height: 1.45;
   }
 
-  /* Galerie mobile : portraits empilés, largeur 75 % */
+  /* Section 5 : trois portraits empilés, largeur 75 % */
   .galerie-section {
-    padding: 18px 0 38px;
+    height: auto;
+    min-height: 92svh;
+    padding: 35px 0 50px;
+    overflow: visible;
   }
 
   .galerie {
     width: 100%;
-    height: 100%;
+    height: auto;
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    gap: 8px;
+    gap: 22px;
   }
 
   .galerie img {
@@ -472,35 +513,45 @@ h1, h2, h3 {
     max-width: 75%;
     max-height: none;
     object-fit: contain;
-    flex: 0 0 auto;
+    flex: none;
   }
 
   .photo-credit {
-    bottom: 10px;
+    position: static;
+    margin-top: 25px;
     font-size: 0.58rem;
+    text-align: center;
   }
 
-  .cadeaux-image {
-    height: 32vh;
+  /* Section 7 */
+  .rsvp-section {
+    min-height: 92svh;
+    height: 92svh;
+    overflow: hidden;
+  }
+
+  .rsvp-section h2 {
+    font-size: 1.8rem;
+    margin-bottom: 20px;
   }
 
   .rsvp-image {
     width: 85%;
-    max-height: 38vh;
+    max-height: none;
   }
 
   .rsvp-image img {
     width: 100%;
     height: auto;
-    max-height: 38vh;
+    max-height: none;
   }
 }
 
 /* Très petits téléphones */
 @media (max-width: 380px) {
   .programme-section {
-    padding: 18px 6%;
-    gap: 12px;
+    padding: 28px 6%;
+    gap: 20px;
   }
 
   .programme-section h2 {
