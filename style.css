@@ -33,7 +33,7 @@ h1, h2, h3 {
 .section {
   width: 100%;
   height: var(--section-height);
-  margin-bottom: var(--section-gap);
+  /*margin-bottom: var(--section-gap);*/
   position: relative;
   overflow: hidden;
   padding: 60px 8%;
