@@ -186,7 +186,7 @@ h1, h2, h3 {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 10%;
-  align-items: center;
+  /*align-items: center;*/
 }
 
 .programme-column,
@@ -217,7 +217,7 @@ h1, h2, h3 {
 }
 
 .reception-item {
-  margin-bottom: 18px;
+  margin-bottom: 16px;
 }
 
 .reception-item h3 {
@@ -226,8 +226,8 @@ h1, h2, h3 {
 }
 
 .reception-item p {
-  font-size: 0.8rem;
-  line-height: 1.6;
+  font-size: 0.7rem;
+  line-height: 1.5;
 }
 
 /* Section 5 : galerie */
