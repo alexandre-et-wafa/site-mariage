@@ -315,18 +315,18 @@ h1, h2, h3 {
   align-items: center;
 }
 
-.rsvp-section h2 {
+.rsvp-title {
   position: relative;
   z-index: 2;
   text-align: center;
+}
+
+.rsvp-title h2 {
   font-size: clamp(2rem, 4vw, 3.5rem);
   margin-bottom: 25px;
 }
 
-.rsvp-section span {
-  position: relative;
-  z-index: 2;
-  text-align: center;
+.rsvp-title span {
   display: block;
   font-family: 'Montserrat', sans-serif;
   font-size: 0.9rem;
