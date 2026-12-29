@@ -323,23 +323,21 @@ h1, h2, h3 {
 
 .rsvp-title h2 {
   font-size: clamp(2rem, 4vw, 3.5rem);
-  margin-bottom: 25px;
 }
 
-.rsvp-title span {
+.rsvp-title p {
   display: block;
-  font-family: 'Montserrat', sans-serif;
-  font-size: 0.9rem;
+  font-size: 0.8rem;
   letter-spacing: 0.3em;
-  text-transform: uppercase;
-  margin-top: 18px;
+  margin-top: 16px;
+  margin-bottom: 16px;
 }
 
 .rsvp-image {
   position: relative;
   z-index: 2;
   width: min(60%, 550px);
-  max-height: 48vh;
+  max-height: 40vh;
   display: flex;
   justify-content: center;
   overflow: hidden;
